@@ -1,0 +1,21 @@
+extends ../templates/public
+
+
+append head
+  title Iniciar Sesion
+
+
+append content
+  .container.h-100
+    .row.h-100.align-items-center.justify-content-center
+      .col-md-7
+        .contenido.p-5.bg-light
+          h2.text-center.bg-primary.text-light.py-2.text-uppercase Login Administradores
+          form
+
+            +input('email','email','Email address','Enter email')
+            +input('password','password','Password','Password')
+            .form-check
+              input#exampleCheck1.form-check-input(type='checkbox')
+              label.form-check-label(for='exampleCheck1') Recordar
+            +submit('Agregar')

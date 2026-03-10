@@ -1,0 +1,11 @@
+extends ../templates/admin
+
+
+append head
+  title Ventas
+  - var active = 'ventas';
+
+append content
+  .container
+    h2.text-center.mb-4 Ventas
+    #ventas(style='height: 300px')

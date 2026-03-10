@@ -1,0 +1,18 @@
+doctype html
+
+html
+  head
+    block head
+
+    include ../parts/head
+
+  body.h-100
+    include ../mixins
+    include ../parts/nav
+    include ../parts/menu
+
+    main.pt-4
+      block content
+
+
+    include ../parts/scripts

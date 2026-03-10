@@ -1,0 +1,17 @@
+extends ../templates/admin
+
+
+append head
+  title Clientes
+  - var active = 'clientes';
+
+append content
+  .container
+    h2.text-center.mb-4 Nuevo Cliente
+    .row
+      .col
+        form.needs-validation(novalidate='')
+          +input('text','nombre','Nombre','Nombre del cliente')
+          +input('text','apellido','Apellido','Apellido del cliente')
+          +input('email','email','Correo','Correo electronico del cliente')
+          +submit('agregar')

@@ -1,0 +1,19 @@
+mixin input(_type,_name,_label,_placeholder)
+  .form-group
+    label(for=_name) #{_label}
+    input#email.form-control(type=_type placeholder=_placeholder name=_name)
+
+mixin submit(title,_class="primary")
+  button.btn(type='submit' class="btn-"+_class) #{title}
+
+
+mixin menu_item(url,icon,title,name)
+  li.nav-item(class=( active==name ? 'activo' : undefined ))
+    a.nav-link.text-light.d-flex.align-items-center(href=url  )
+      i.material-icons.mr-2 #{icon}
+      |  #{title}
+
+mixin table_buttons(del,ed,show)
+  a.btn.btn-danger(href=del ) Borrar
+  a.btn.btn-success(href=ed ) Editar
+  a.btn.btn-primary(href=show ) Ver 
